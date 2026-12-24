@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Graff Exchange logo</title>
+  <desc id="desc">Geometric gold G monogram with exchange arrows</desc>
+  <defs>
+    <linearGradient id="gold" x1="16" y1="14" x2="80" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f2d487"/>
+      <stop offset="0.48" stop-color="#d5ad5c"/>
+      <stop offset="1" stop-color="#9a6c26"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="16" y1="12" x2="80" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b414a"/>
+      <stop offset="1" stop-color="#171a1f"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="90" height="90" rx="19" fill="url(#glass)" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M68 31.5A27 27 0 1 0 70 62" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M70 47H49" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+  <path d="m61 38 9 9-9 9" fill="none" stroke="url(#gold)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 73h18" fill="none" stroke="#ffffff" stroke-opacity=".72" stroke-width="2" stroke-linecap="round"/>
+</svg>

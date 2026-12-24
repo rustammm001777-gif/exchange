@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" role="img" aria-labelledby="title desc">
+  <title id="title">Graff Exchange emblem</title>
+  <desc id="desc">Dark gold circular exchange emblem for Graff Exchange</desc>
+  <defs>
+    <radialGradient id="background" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#171d27"/>
+      <stop offset="1" stop-color="#080c12"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="20%" y1="8%" x2="85%" y2="92%">
+      <stop stop-color="#ffe36b"/>
+      <stop offset="0.48" stop-color="#f4bd18"/>
+      <stop offset="1" stop-color="#c78400"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="dotPath" d="M384 77a307 307 0 1 1 0 614a307 307 0 1 1 0-614z"/>
+  </defs>
+
+  <rect width="768" height="768" fill="url(#background)"/>
+  <circle cx="384" cy="310" r="255" fill="none" stroke="#f4bd18" stroke-opacity=".12" stroke-width="1"/>
+  <circle cx="384" cy="310" r="256" fill="none" stroke="url(#gold)" stroke-width="6"/>
+  <circle cx="384" cy="310" r="232" fill="none" stroke="url(#gold)" stroke-width="3" stroke-dasharray="5 10"/>
+  <circle cx="384" cy="310" r="219" fill="none" stroke="#f4bd18" stroke-opacity=".18" stroke-width="1"/>
+
+  <g fill="#ffd43a" filter="url(#glow)">
+    <circle cx="384" cy="61" r="5"/><circle cx="482" cy="80" r="5"/><circle cx="570" cy="135" r="5"/>
+    <circle cx="634" cy="216" r="5"/><circle cx="658" cy="310" r="5"/><circle cx="634" cy="404" r="5"/>
+    <circle cx="570" cy="485" r="5"/><circle cx="482" cy="540" r="5"/><circle cx="384" cy="559" r="5"/>
+    <circle cx="286" cy="540" r="5"/><circle cx="198" cy="485" r="5"/><circle cx="134" cy="404" r="5"/>
+    <circle cx="110" cy="310" r="5"/><circle cx="134" cy="216" r="5"/><circle cx="198" cy="135" r="5"/><circle cx="286" cy="80" r="5"/>
+  </g>
+
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M421 215c-16-14-37-21-59-21c-53 0-92 50-92 116c0 67 39 117 92 117c26 0 46-7 64-23" stroke-width="17"/>
+    <path d="M347 310h103" stroke-width="17"/>
+    <path d="M419 274l36 36-36 36" stroke-width="10"/>
+    <path d="M384 194v232" stroke-width="4" stroke-dasharray="3 15"/>
+    <path d="M389 194l-22-24M389 194l22-24" stroke-width="8"/>
+    <path d="M343 433h83" stroke-width="17"/>
+    <path d="M426 395l38 38-38 38" stroke-width="10"/>
+  </g>
+
+  <g fill="url(#gold)" font-family="Georgia, serif" text-anchor="middle">
+    <text x="245" y="207" font-size="38">$</text>
+    <text x="521" y="432" font-size="38">€</text>
+  </g>
+
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="384" y="658" fill="#ffffff" font-size="39" letter-spacing="8">GRAFF</text>
+    <text x="384" y="699" fill="url(#gold)" font-size="18" letter-spacing="8">EXCHANGE</text>
+  </g>
+</svg>

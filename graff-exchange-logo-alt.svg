@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Graff Exchange alternate logo</title>
+  <desc id="desc">Minimal GE monogram in a gold circular frame</desc>
+  <defs>
+    <linearGradient id="gold" x1="18" y1="16" x2="102" y2="104" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f6dc91"/>
+      <stop offset="0.48" stop-color="#d5ad5c"/>
+      <stop offset="1" stop-color="#8f6222"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="18" y1="14" x2="100" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3a4048"/>
+      <stop offset="1" stop-color="#15181c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="55" fill="url(#surface)" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="60" cy="60" r="45" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="1"/>
+  <path d="M66 37c-4-4-9-6-15-6-12 0-21 12-21 29s9 29 21 29c7 0 12-2 16-6" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M45 60h19" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M76 32v56M76 32h15M76 60h12M76 88h15" fill="none" stroke="#ffffff" stroke-opacity=".9" stroke-width="4" stroke-linecap="round"/>
+  <path d="M24 96h72" stroke="url(#gold)" stroke-width="1" stroke-opacity=".7"/>
+</svg>
